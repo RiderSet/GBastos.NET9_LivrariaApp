@@ -1,0 +1,55 @@
+###############################
+# VISUAL STUDIO / .NET
+###############################
+
+# Arquivos de usuário
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Pasta temporária do Visual Studio
+.vs/
+
+# Build .NET
+bin/
+obj/
+Debug/
+Release/
+out/
+TestResults/
+
+# Configurações locais
+*.local.json
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+###############################
+# GERAL
+###############################
+
+# Sistema operacional
+Thumbs.db
+ehthumbs.db
+.DS_Store
+desktop.ini
+
+# Arquivos de backup
+*~
+*.swp
+*.tmp
+
+# IDEs adicionais
+.idea/
+*.iml
+.vscode/
+
+# Outros arquivos que travam o Git
+*.vsidx
+*.pid

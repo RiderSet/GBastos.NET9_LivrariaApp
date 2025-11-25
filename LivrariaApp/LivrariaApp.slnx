@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="../Application/Application.csproj" />
+    <Project Path="../Domain/Domain.csproj" />
+    <Project Path="../Infraestructure/Infraestructure.csproj" />
+    <Project Path="API.csproj" />
+  </Folder>
+  <Project Path="../LivrariaTest/LivrariaTest.csproj" />
+</Solution>
